@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <style name="Theme.Music1" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:colorBackground">#FFFFFF</item>
+        <item name="colorPrimary">#1976D2</item>
+        <item name="colorPrimaryDark">#115293</item>
+        <item name="colorAccent">#1976D2</item>
+    </style>
 
-    <style name="Theme.Music1" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="CastButtonTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:colorBackground">#FFFFFF</item>
+        <item name="android:background">#FFFFFF</item>
+        <item name="mediaRouteAudioTrackDrawable">@android:drawable/ic_menu_gallery</item>
+    </style>
 </resources>
